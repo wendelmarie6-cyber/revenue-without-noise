@@ -238,8 +238,11 @@ https://revenue-without-noise.vercel.app. Environment variables in Vercel:
 
 ### Database changes (migrations)
 
-Development and the live site have separate Supabase databases. A change to a
-collection or field reaches the live database only as a migration:
+Development and the live site have separate Supabase databases. In Vercel,
+`DATABASE_URL` (the live database) is scoped to **Production** only, so no
+preview deployment can reach it; the development database is used only
+locally, from `.env`. A change to a collection or field reaches the live
+database only as a migration:
 
 1. Change the field in code; `npm run dev` updates the development database.
 2. Write the migration (SQL generated from the code, reviewed in the diff):
