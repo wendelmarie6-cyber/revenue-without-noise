@@ -304,6 +304,8 @@ localization), email notifications for applications.
 
 - AI code review of 25 Nov 2026 with every finding and what was done about it:
   [`docs/reviews/2026-11-25-ai-code-review.md`](docs/reviews/2026-11-25-ai-code-review.md).
+- Sprint 4 project review of 4 Dec 2026 (100/100) with the suggestions still open:
+  [`docs/reviews/2026-12-04-stl-review.md`](docs/reviews/2026-12-04-stl-review.md).
   All review reports live in [`docs/reviews/`](docs/reviews/).
 - Tests, from fast to slow: unit tests of the paid rule
   (`tests/unit/fulfilment.test.ts`, `npm test`); the webhook end to end
